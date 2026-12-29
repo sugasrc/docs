@@ -82,7 +82,12 @@
       },
       {
         "group": "Operate",
-        "pages": ["operate/deployments", "operate/logs", "operate/metrics"]
+        "pages": [
+          "operate/deployments",
+          "operate/logs",
+          "operate/metrics",
+          "operate/inactivity-pauses"
+        ]
       },
       {
         "group": "Agents",
