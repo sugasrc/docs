@@ -1,0 +1,44 @@
+---
+title: Inactivity Pauses on Free
+description: Learn what a pause warning means, how to prevent inactivity pauses with Pro, and how to resume on Free.
+---
+
+If you received a **pause warning**, your environment is still running. The email lists the affected environments and the earliest date we may pause them (UTC).
+
+If you received a **pause confirmation**, you can [resume the environment on Free](#resume-a-paused-environment).
+
+## Why you received a warning
+
+To make room for active projects on Free, Suga reviews project activity across your [organization](/concepts/organizations). We send a warning after at least **seven days** of low activity.
+
+We give your organization at least **48 hours' notice** and check activity again before pausing. If project activity picks up, your environment keeps running.
+
+For example, a portfolio site can get visitors every day while you go weeks between updates. Traffic and repeated sign-ins alone won't keep an environment running indefinitely on Free.
+
+## Prevent inactivity pauses with Pro
+
+If your app needs to stay online between releases, upgrade **before the date in the email**. On [Pro and Enterprise](/reference/limits), Suga won't pause any environment in your organization for inactivity.
+
+An organization owner or admin can upgrade in two steps.
+
+1. Select **Upgrade to Pro** in the warning email, or open the [dashboard](https://dashboard.suga.app), select the organization named in the email, and open **Billing**.
+2. Select **Upgrade**, choose **Pro**, and complete checkout.
+
+## What happens during a pause
+
+Suga stops the services in the affected environment and emails you to confirm. Requests to your app won't restart it.
+
+- Suga keeps your configuration, environment variables, and data stored on [volumes](/configure/volumes). Files written only to a container's temporary filesystem can be lost.
+- You can edit the draft while the environment is paused. Resume the environment before deploying changes.
+
+## Resume a paused environment
+
+You can resume on Free. If you've already upgraded, you still need to resume each paused environment.
+
+1. Open the environment link in the confirmation email, or select the organization, project, and environment in the [dashboard](https://dashboard.suga.app).
+2. In the **Paused for inactivity** banner, select **Resume**.
+3. Open **History** to follow the rollout. Suga restores the last successful deployment and leaves any [draft changes](/operate/deployments#undeployed-changes) for you to deploy separately.
+
+If activity drops again on Free, we'll send a new warning before another pause.
+
+If the banner shows a different reason for the pause, follow the instructions there or [contact support](/support/contact).
